@@ -1,0 +1,15 @@
+log ===== S3 FEEDER LIMIT 6 kW during evening peak =====
+reset
+wait 600
+monitor on
+speed 700
+start
+wait-tick 17
+log --- narrowing feeder to 6 kW ---
+cap 6
+wait-tick 21
+log --- restoring feeder to 25 kW ---
+cap 25
+wait-finish
+log ===== S3 DONE =====
+end

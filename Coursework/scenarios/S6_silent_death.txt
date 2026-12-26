@@ -1,0 +1,14 @@
+log ===== S6 SILENT MARKET DEATH (watchdog path) =====
+reset
+wait 600
+monitor on
+speed 900
+start
+wait-tick 12
+log --- silent kill: no MARKET_DIED notification ---
+kill silent
+wait-market
+log --- new market elected via watchdog ---
+wait-finish
+log ===== S6 DONE =====
+end

@@ -1,7 +1,8 @@
 {
     "java.project.sourcePaths": [
         "Tsk1/src",
-        "Tsk2/src"
+        "Tsk2/src",
+        "Coursework/src"
     ],
     "java.project.referencedLibraries": [
         "lib/**/*.jar"

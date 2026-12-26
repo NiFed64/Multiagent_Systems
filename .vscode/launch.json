@@ -3,6 +3,20 @@
   "configurations": [
     {
       "type": "java",
+      "name": "AgentContainerCW",
+      "request": "launch",
+      "mainClass": "AgentContainerCW",
+      "projectName": "Lab1_e042b43a"
+    },
+    {
+      "type": "java",
+      "name": "MainContainerCW",
+      "request": "launch",
+      "mainClass": "MainContainerCW",
+      "projectName": "Lab1_e042b43a"
+    },
+    {
+      "type": "java",
       "name": "AgentContainerTsk1",
       "request": "launch",
       "mainClass": "AgentContainerTsk1",

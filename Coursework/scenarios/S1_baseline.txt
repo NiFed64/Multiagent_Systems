@@ -1,0 +1,10 @@
+log ===== S1 BASELINE (market + batteries) =====
+reset
+wait 600
+monitor on
+verbose off
+speed 700
+start
+wait-finish
+log ===== S1 DONE =====
+end

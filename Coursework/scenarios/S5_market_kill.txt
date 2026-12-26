@@ -1,0 +1,14 @@
+log ===== S5 MARKET KILL (graceful) + RE-ELECTION =====
+reset
+wait 600
+monitor on
+speed 900
+start
+wait-tick 12
+log --- killing market gracefully ---
+kill
+wait-market
+log --- new market elected, waiting for completion ---
+wait-finish
+log ===== S5 DONE =====
+end

@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CW: compile",
+      "type": "shell",
+      "command": "javac",
+      "args": [
+        "-encoding", "UTF-8",
+        "-cp", "lib/*",
+        "-sourcepath", "Coursework/src",
+        "-d", "out",
+        "Coursework/src/MainContainerCW.java",
+        "Coursework/src/AgentContainerCW.java"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "CW: main container (RMA)",
+      "type": "shell",
+      "command": "java",
+      "args": ["-Dfile.encoding=UTF-8", "-cp", "out;lib/*", "MainContainerCW"],
+      "dependsOn": "CW: compile",
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "group": "cw" }
+    },
+    {
+      "label": "CW: agent container",
+      "type": "shell",
+      "command": "java",
+      "args": ["-Dfile.encoding=UTF-8", "-cp", "out;lib/*", "AgentContainerCW"],
+      "dependsOn": "CW: compile",
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "group": "cw", "focus": true }
+    },
+    {
+      "label": "CW: agent container (no batteries, S2)",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "-Dfile.encoding=UTF-8",
+        "-Dcw.batteries=off",
+        "-cp", "out;lib/*",
+        "AgentContainerCW"
+      ],
+      "dependsOn": "CW: compile",
+      "problemMatcher": [],
+      "presentation": { "panel": "dedicated", "group": "cw", "focus": true }
+    }
+  ]
+}

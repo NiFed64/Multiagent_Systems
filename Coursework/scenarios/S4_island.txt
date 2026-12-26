@@ -1,0 +1,15 @@
+log ===== S4 ISLAND MODE (feeder lost) =====
+reset
+wait 600
+monitor on
+speed 700
+start
+wait-tick 18
+log --- feeder lost: ISLAND ON ---
+island on
+wait-tick 21
+log --- feeder restored: ISLAND OFF ---
+island off
+wait-finish
+log ===== S4 DONE =====
+end
